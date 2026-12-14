@@ -316,14 +316,14 @@ The structure and deliverables described here are **planned**; they are not clai
 
 ### Documentation Checklist
 
-- [ ] Project scope and stakeholder analysis
-- [ ] Functional and non-functional requirements
-- [ ] Use-case catalogue and diagrams
-- [ ] Business rules catalogue
-- [ ] Analysis and design class diagrams
-- [ ] Sequence and activity diagrams
-- [ ] MCD, MLD, and MPD
-- [ ] PostgreSQL schema and data dictionary
+- [x] Project scope and stakeholder analysis
+- [x] Functional and non-functional requirements
+- [x] Use-case catalogue and diagrams
+- [x] Business rules catalogue
+- [x] Analysis and design class diagrams
+- [x] Sequence and activity diagrams
+- [x] MCD, MLD, and MPD
+- [x] PostgreSQL schema and data dictionary
 - [ ] REST API OpenAPI contract
 - [ ] Stripe payment workflow and webhook rules
 - [ ] Test strategy and traceability matrix
